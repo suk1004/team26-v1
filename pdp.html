@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Poom</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+
+
+    <div class="main">
+      <div class="app pdp-wrap">
+
+        <!-- header -->
+        <header class="pdp-header" aria-label="상품 상세 상단">
+          <div class="pdp-top-row">
+            <button type="button" class="pdp-icon-btn pdp-back" aria-label="뒤로가기">
+              <img src="img/pdp/icon_right.png" alt="">
+            </button>
+
+            <h1 class="pdp-logo">
+              <a href="#none" aria-label="POOM home">
+                <img src="img/poom_logoE_red.png" alt="">
+              </a>
+            </h1>
+
+            <div class="pdp-top-icons">
+              <button type="button" class="pdp-icon-btn" aria-label="검색">
+                <img src="img/main/icon_search.png" alt="">
+              </button>
+              <button type="button" class="pdp-icon-btn" aria-label="장바구니">
+                <img src="img/main/icon_cart.png" alt="">
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="pdp-content">
+
+          <!-- hero image -->
+          <section class="pdp-hero" aria-label="상품 대표 이미지">
+            <div class="pdp-hero-img">
+              <img src="img/pdp/sub_visual.jpg" alt="">
+            </div>
+          </section>
+
+          <!-- summary -->
+          <section class="pdp-summary" aria-label="상품 요약">
+            <div class="pdp-brand-row">
+              <button type="button" class="pdp-badge" aria-label="브랜드">
+                <img src="img/pdp/icon_star_line.png" alt="">
+              </button>
+              <a href="#none" class="pdp-brand">드림씨앤씨</a>
+              <span class="pdp-brand-arrow" aria-hidden="true">›</span>
+            </div>
+
+            <h2 class="pdp-title">[공식정품] 그로밋 맥그로우 펭귄 중형 인형 - 40cm</h2>
+
+            <div class="pdp-meta">
+              <span class="pdp-rate">
+                <span class="pdp-rate-star" aria-hidden="true">★</span>
+                <b>5.0</b>
+                <span class="pdp-meta-sub">|</span>
+                <a href="#reviews" class="pdp-meta-link">2 후기 보기</a>
+              </span>
+            </div>
+
+            <div class="pdp-price">
+              <div class="pdp-price-top">
+                <span class="pdp-sale">23%</span>
+                <span class="pdp-before">18,000원</span>
+              </div>
+
+              <div class="pdp-price-main">
+                <strong class="pdp-final">13,900원</strong>
+                <span class="pdp-benefit-tag">
+                  <img src="img/pdp/icon_sell.png" alt="">
+                  <em>품플러스 혜택가</em>
+                </span>
+                <button type="button" class="pdp-benefit-btn" aria-label="혜택받기">
+                  <img src="img/pdp/btn_copon.png" alt="">
+                </button>
+              </div>
+
+              <button type="button" class="pdp-store-btn" aria-label="구매 가능 매장 보기">
+                구매 가능 매장 보기
+              </button>
+            </div>
+
+            <div class="pdp-info-list" aria-label="추가 정보">
+              <div class="pdp-info-row">
+                <span class="pdp-info-k">적립안내</span>
+                <span class="pdp-info-v">포인트 139원 적립</span>
+              </div>
+              <div class="pdp-info-row">
+                <span class="pdp-info-k">혜택안내</span>
+                <span class="pdp-info-v">NH카드 결제 시 최대 6개월 무이자</span>
+              </div>
+              <div class="pdp-info-row">
+                <span class="pdp-info-k">배송안내</span>
+                <span class="pdp-info-v">배송비 무료배송</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- tabs -->
+          <section class="pdp-tabs" aria-label="상품 상세 탭">
+            <div class="pdp-tab-row">
+              <button type="button" class="pdp-tab is-active" data-tab="info">기본정보</button>
+              <button type="button" class="pdp-tab" data-tab="reviews">상품후기(2)</button>
+              <button type="button" class="pdp-tab" data-tab="qa">Q&amp;A</button>
+            </div>
+          </section>
+
+          <!-- detail (image above 펼쳐보기) -->
+          <section class="pdp-detail" id="info" aria-label="상품 상세">
+
+            <!-- fold area -->
+            <div class="pdp-fold" data-collapsed="1" aria-label="상세 이미지 펼쳐보기">
+              <div class="pdp-fold-inner">
+                <img src="img/pdp/PDP.jpg" alt="">
+              </div>
+
+              <div class="pdp-fold-dim" aria-hidden="true"></div>
+
+              <button type="button" class="pdp-fold-btn" aria-expanded="false">
+                <span class="pdp-fold-text">펼쳐보기</span>
+                <span class="pdp-fold-arrow" aria-hidden="true">⌄</span>
+              </button>
+            </div>
+          </section>
+
+          
+          <!-- ✅ seller box -->
+          <section class="pdp-seller" aria-label="판매자 정보">
+            <div class="pdp-seller-row">
+              <div class="pdp-seller-txt">
+                <p class="pdp-seller-name">드림씨앤씨</p>
+                <p class="pdp-seller-tags">#공식정품 #그로밋키링 #무민인형</p>
+              </div>
+
+              <button type="button" class="pdp-seller-fav" aria-label="판매자 찜">
+                <img src="img/pdp/icon_star_line.png" alt="">
+              </button>
+            </div>
+          </section>
+
+          <!-- ✅ seller event banner -->
+          <section class="pdp-event" aria-label="판매자 기획전">
+            <h3 class="pdp-event-title">[드림씨앤씨] 캐릭터 특가전</h3>
+
+            <a href="#none" class="pdp-event-box" aria-label="특가전 배너">
+              <div class="pdp-event-img">
+                <img src="img/pdp/promotion01.jpg" alt="">
+              </div>
+
+              <div class="pdp-event-txt">
+                <p class="pdp-event-desc">하나를 사도 제대로-<br>공식정품으로 만나보세요!</p>
+                <p class="pdp-event-rate">~39%</p>
+              </div>
+            </a>
+          </section>
+
+          <!-- ✅ seller recommended -->
+          <section class="pdp-reco" aria-label="판매자 추천 상품">
+            <h3 class="pdp-reco-title">판매자 추천 상품</h3>
+
+            <ul class="pdp-reco-list">
+              <li class="pdp-reco-item">
+                <a href="#none" class="pdp-reco-thumb"><img src="img/pdp/promotion02.jpg" alt=""></a>
+
+                <div class="pdp-reco-info">
+                  <p class="pdp-reco-name">[공식정품] 월레스와 그로밋 키링 인형 - 16cm</p>
+                  <div class="pdp-reco-price">
+                    <span class="pdp-reco-before">12,000원</span>
+                    <span class="pdp-reco-sale">18%</span>
+                    <strong class="pdp-reco-now">9,800원</strong>
+                  </div>
+                </div>
+
+                <button type="button" class="pdp-reco-heart" aria-label="찜">♡</button>
+              </li>
+
+              <li class="pdp-reco-item">
+                <a href="#none" class="pdp-reco-thumb"><img src="img/pdp/promotion03.jpg" alt=""></a>
+
+                <div class="pdp-reco-info">
+                  <p class="pdp-reco-name">[공식정품] 숀더쉽 키링 인형 - 16cm</p>
+                  <div class="pdp-reco-price">
+                    <span class="pdp-reco-before">12,000원</span>
+                    <span class="pdp-reco-sale">18%</span>
+                    <strong class="pdp-reco-now">9,800원</strong>
+                  </div>
+                </div>
+
+                <button type="button" class="pdp-reco-heart" aria-label="찜">♡</button>
+              </li>
+            </ul>
+          </section>
+
+          <!-- footer -->
+          <footer class="footer">
+            <div class="footer-inner">
+
+              <nav class="footer-nav" aria-label="푸터 메뉴">
+                <ul>
+                  <li><a href="#none">POOM</a></li>
+                  <li><a href="#none">회사소개</a></li>
+                  <li><a href="#none">고객감동센터</a></li>
+                  <li><a href="#none">매장안내</a></li>
+                  <li><a href="#none">APP 설치</a></li>
+                </ul>
+              </nav>
+
+              <div class="footer-info">
+                <button type="button" class="footer-company" aria-label="브랜드 선택">
+                  (주) 아트박스 <span aria-hidden="true">∨</span>
+                </button>
+                <p class="footer-copy">© 2020 ARTBOX CO., LTD ALL RIGHTS RESERVED</p>
+              </div>
+
+              <div class="footer-bottom">
+                <div class="footer-sns">
+                  <a href="#none" aria-label="인스타그램"><img src="img/main/logo_insta.png" alt=""></a>
+                  <a href="#none" aria-label="페이스북"><img src="img/main/logo_facebook.png" alt=""></a>
+                  <a href="#none" aria-label="유튜브"><img src="img/main/logo_youtube.png" alt=""></a>
+                </div>
+
+              </div>
+
+              <button type="button" class="footer-top" aria-label="상단으로">
+                <img src="img/main/icon_top-arrow.jpg" alt="">
+              </button>
+
+            </div>
+          </footer>
+
+
+          <div class="pdp-spacer"></div>
+        </main>
+
+        <!-- bottom action -->
+        <nav class="pdp-bottom" aria-label="구매 하단 영역">
+          <button type="button" class="pdp-like" aria-label="찜">
+            <img src="img/pdp/icon_heart_line.png" alt="">
+          </button>
+
+          <button type="button" class="pdp-gift" aria-label="선물하기">
+            <img src="img/pdp/icon_gift.png" alt="">
+            <span>선물하기</span>
+          </button>
+
+          <button type="button" class="pdp-buy" aria-label="구매하기">
+            구매하기
+          </button>
+        </nav>
+
+      </div>
+    </div>
+
+    <script src="js/pdp.js"></script>
+  </body>
+</html>

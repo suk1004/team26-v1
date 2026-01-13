@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>Poom</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="main">
+    <div class="app main-wrap">
+
+      <!-- header -->
+      <header class="main-header">
+        <div class="top-row">
+          <h1 class="logo">
+            <a href="#none" aria-label="POOM home">
+              <img src="img/poom_logoE_red.png" alt="poom">
+            </a>
+          </h1>
+
+          <div class="search">
+            <button type="button" class="search-btn" aria-label="검색">
+              <input
+                type="search"
+                class="search-input"
+                placeholder="오늘은 어떤 게 끌리세요?"
+                aria-label="검색"
+              />
+            </button>
+          </div>
+
+          <div class="top-icons">
+            <button type="button" class="icon-btn" aria-label="검색">
+              <img src="img/main/icon_search.png" alt="">
+            </button>
+            <button type="button" class="icon-btn" aria-label="장바구니">
+              <img src="img/main/icon_cart.png" alt="">
+            </button>
+          </div>
+        </div>
+
+        <nav class="tab-row" aria-label="메인 탭">
+          <button type="button" class="tab active">BEST</button>
+          <button type="button" class="tab">기획전</button>
+          <button type="button" class="tab">품 플러스(poom+)</button>
+          <button type="button" class="tab">이벤트</button>
+          <button type="button" class="tab">대량구매문의</button>
+        </nav>
+      </header>
+
+      <main class="main-content">
+
+        <!-- hero -->
+        <section class="hero" aria-label="메인 배너">
+          <div class="hero-slider" data-autoplay="1" data-interval="3500">
+            <div class="hero-track">
+              <article class="hero-slide is-active">
+                <a href="#none" class="hero-link">
+                  <img src="img/main/main_visual1.png" alt="메인 배너 1">
+                </a>
+              </article>
+
+              <article class="hero-slide">
+                <a href="#none" class="hero-link">
+                  <img src="img/main/main_visual2.png" alt="메인 배너 2">
+                </a>
+              </article>
+
+              <article class="hero-slide">
+                <a href="#none" class="hero-link">
+                  <img src="img/main/main_visual3.png" alt="메인 배너 3">
+                </a>
+              </article>
+
+              <article class="hero-slide">
+                <a href="#none" class="hero-link">
+                  <img src="img/main/main_visual4.png" alt="메인 배너 4">
+                </a>
+              </article>
+            </div>
+
+            <div class="hero-ui">
+              <button type="button" class="hero-play" aria-label="재생/일시정지">⏸</button>
+              <div class="hero-page" aria-label="배너 페이지">
+                <span class="now">1</span>
+                <span class="slash">/</span>
+                <span class="total">4</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- quick -->
+        <section class="quick" aria-label="빠른 메뉴">
+          <ul class="quick-list">
+            <!-- li 9개 그대로 -->
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword1.png" alt=""><span>바이품디자인</span></a></li>
+            <li><a href="pdp.html" class="quick-item"><img src="img/main/keyword2.png" alt=""><span>요즘 인기템</span></a></li>
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword3.png" alt=""><span>최저가도전</span></a></li>
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword4.png" alt=""><span>추천 컬렉션</span></a></li>
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword5.png" alt=""><span>선물 PICK</span></a></li>
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword6.png" alt=""><span>오늘의 취향</span></a></li>
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword7.png" alt=""><span>집꾸미기</span></a></li>
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword8.png" alt=""><span>패션템</span></a></li>
+            <li><a href="#none" class="quick-item"><img src="img/main/keyword9.png" alt=""><span>독서</span></a></li>
+          </ul>
+        </section>
+
+        <!-- section1: 기획전(배너 + 가로카드) -->
+        <section class="banner s1" aria-label="기획전">
+
+          <div class="s1-row" aria-label="기획 상품 목록">
+            <ul class="s1-list">
+              <!-- li 반복 -->
+              <li class="s1-card">
+                <a href="#none" class="s1-thumb"><img src="img/main/s1_card_img01.jpg" alt=""></a>
+                <div class="s1-txt">
+                  <p class="s1-brand">도도한날</p>
+                  <p class="s1-name">금메달 왕메달 초콜릿 내맘대로 문구까지</p>
+                  <p class="s1-before">3,500원</p>
+                  <p class="s1-after"><span class="sale">10%</span> <em>3,150원</em></p>
+                </div>
+              </li>
+
+              <li class="s1-card">
+                <a href="#none" class="s1-thumb"><img src="img/main/s1_card_img02.jpg" alt=""></a>
+                <div class="s1-txt">
+                  <p class="s1-brand">도도한날</p>
+                  <p class="s1-name">아나초콜렛 간식박스 용돈박스</p>
+                  <p class="s1-before">9,900원</p>
+                  <p class="s1-after"><span class="sale">10%</span> <em>8,910원</em></p>
+                </div>
+              </li>
+
+              <li class="s1-card">
+                <a href="#none" class="s1-thumb"><img src="img/main/s1_card_img03.jpg" alt=""></a>
+                <div class="s1-txt">
+                  <p class="s1-brand">위니비니</p>
+                  <p class="s1-name">
+                    터틀 구미(GUMMI TURTLES, FILLED)
+                  </p>
+                  <p class="s1-before">2,500원</p>
+                  <p class="s1-after"><span class="sale">5%</span> <em>2,3700원</em></p>
+                </div>
+              </li>
+
+              <li class="s1-card">
+                <a href="#none" class="s1-thumb"><img src="img/main/s1_card_img04.jpg" alt=""></a>
+                <div class="s1-txt">
+                  <p class="s1-brand">아트박스</p>
+                  <p class="s1-name">병젤리 닭발모양젤리 (24013253)</p>
+                  <p class="s1-before">3,900원</p>
+                  <p class="s1-after"><span class="sale">10%</span> <em>3,510원</em></p>
+                </div>
+              </li>
+
+              <li class="s1-card">
+                <a href="#none" class="s1-thumb"><img src="img/main/s1_card_img05.jpg" alt=""></a>
+                <div class="s1-txt">
+                  <p class="s1-brand">마전동상회</p>
+                  <p class="s1-name">제티캔 코코아 초코 음료 초콜렛 드링크 175ml 30개</p>
+                  <p class="s1-before">24,400원</p>
+                  <p class="s1-after"><span class="sale">10%</span> <em>21,960원</em></p>
+                </div>
+              </li>
+
+
+            </ul>
+          </div>
+        </section>
+
+        <div class="pro-banner">
+          <img src="img/main/banner1.png" alt="">
+        </div>
+
+        <!-- MD Pick -->
+        <section class="md" aria-label="MD's Pick">
+          <div class="md-head">
+            <div class="md-head-txt">
+              <h2 class="md-title">MD's Pick</h2>
+              <p class="md-desc">취향을 아는 MD의 감각적인 셀렉션</p>
+            </div>
+
+            <button type="button" class="md-more" aria-label="더보기">
+              <img src="img/main/icon_plus.png" alt="">
+            </button>
+          </div>
+
+          <!-- ✅ 캡쳐처럼: 빨간 라운드 칩 -->
+          <div class="md-chip-row" role="tablist" aria-label="MD 필터">
+            <button type="button" class="md-chip is-active">전체</button>
+            <button type="button" class="md-chip">디자인문구</button>
+            <button type="button" class="md-chip">패션</button>
+            <button type="button" class="md-chip">홈데코</button>
+          </div>
+
+          <div class="md-grid">
+            <article class="md-card">
+              <a href="#none" class="md-thumb"><img src="img/main/s2_card_img01.jpg" alt=""></a>
+              <button type="button" class="md-heart is-on" aria-label="찜">♥</button>
+
+              <p class="md-brand">올뉴프레임</p>
+              <p class="md-name">Airy Basic Pouch - HAPPY2</p>
+              <p class="md-price"><span class="md-sale">30%</span> 13,300원</p>
+            </article>
+
+            <article class="md-card">
+              <a href="#none" class="md-thumb"><img src="img/main/s2_card_img02.jpg" alt=""></a>
+              <button type="button" class="md-heart" aria-label="찜">♡</button>
+
+              <p class="md-brand">아트박스</p>
+              <p class="md-name">엉금이 동전지갑 (28…</p>
+              <p class="md-price"><span class="md-sale">10%</span> 13,800원</p>
+            </article>
+            <!-- ... -->
+          </div>
+        </section>
+
+
+        <!-- Time Deal -->
+        <section class="deal" aria-label="타임딜">
+
+          <!-- 상단 반원 배너(이미지로 넣기) -->
+          <div class="deal-hero" aria-label="타임딜 배너">
+            <img class="deal-hero-img" src="img/main/s3_timedeal_top.png" alt="">
+
+          </div>
+
+          <!-- 남은 시간 (빨간 숫자) -->
+          <div class="deal-timer" aria-label="남은 시간">
+            <span class="deal-time" id="dealTime">13:59:10</span>
+          </div>
+
+          <!-- 상품 리스트 -->
+          <ul class="deal-list">
+            <li class="deal-item">
+              <a href="#none" class="deal-thumb">
+                <img src="img/main/s3_img01.jpg" alt="">
+              </a>
+
+              <div class="deal-info">
+                <p class="deal-sale">20%</p>
+                <p class="deal-brand">아트박스</p>
+                <p class="deal-name">충전식 오스팩 곰돌이</p>
+
+                <div class="deal-price">
+                  <p class="deal-now">19,900원</p>
+                  <p class="deal-before">15,920원</p>
+                </div>
+              </div>
+
+              <button type="button" class="deal-heart" aria-label="찜">♡</button>
+            </li>
+            <li class="deal-item">
+              <a href="#none" class="deal-thumb">
+                <img src="img/main/s3_img02.jpg" alt="">
+              </a>
+
+              <div class="deal-info">
+                <p class="deal-sale">22%</p>
+                <p class="deal-brand">코리아보드게임즈</p>
+                <p class="deal-name">루미큐브 퍼니백 미니</p>
+
+                <div class="deal-price">
+                  <p class="deal-now">27,220원</p>
+                  <p class="deal-before">35,000원</p>
+                </div>
+              </div>
+
+              <button type="button" class="deal-heart" aria-label="찜">♡</button>
+            </li>
+            <li class="deal-item">
+              <a href="#none" class="deal-thumb">
+                <img src="img/main/s3_img03.jpg" alt="">
+              </a>
+
+              <div class="deal-info">
+                <p class="deal-sale">39%</p>
+                <p class="deal-brand">멈칫</p>
+                <p class="deal-name">멈칫 헤어 앤 바디미스트 105ml(8종 中 택1)</p>
+
+                <div class="deal-price">
+                  <p class="deal-now">7,900원</p>
+                  <p class="deal-before">13,000원</p>
+                </div>
+              </div>
+
+              <div class="deal-info">
+                <p class="deal-sale">33%</p>
+                <p class="deal-brand">보니타빈백</p>
+                <p class="deal-name">대형 블루밍 B807 스웨이드 빈백 소파 [단품]</p>
+
+                <div class="deal-price">
+                  <p class="deal-now">94,000원</p>
+                  <p class="deal-before">140,000원</p>
+                </div>
+              </div>
+
+              <button type="button" class="deal-heart" aria-label="찜">♡</button>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <section class="banner">
+          <a href="#none" class="banner-link">
+            <img src="img/main/banner2.png" alt="끝없는 할인 혜택">
+          </a>
+        </section>
+
+        <!-- HOT keyword -->
+        <section class="kw" aria-label="HOT Keyword">
+          <div class="kw-head">
+            <h2 class="kw-title">HOT Keyword</h2>
+          </div>
+
+          <div class="kw-row">
+            <div class="kw-track">
+
+              <!-- column 1 -->
+              <div class="kw-col kw-col--blue">
+                <a href="#none" class="kw-top" aria-label="키워드">
+                  <img class="kw-top-img" src="img/main/s4_titlecard1.jpg" alt="">
+
+                </a>
+
+                <ul class="kw-list">
+                  <li class="kw-item">
+                    <a href="pdp.html" class="kw-thumb"><img src="img/main/s4_img1.jpg" alt=""></a>
+                    <div class="kw-txt">
+                      <p class="kw-brand">드림씨앤씨</p>
+                      <p class="kw-name">[공식정품] 그로밋 맥그로우 펭귄 중형 인형 - 40cm</p>
+                      <p class="kw-price"><span class="kw-sale">23%</span> 13,900원 <del class="kw-before">18,000원</del></p>
+                    </div>
+                    <button type="button" class="kw-heart is-on" aria-label="찜">♥</button>
+                  </li>
+
+                  <li class="kw-item">
+                    <a href="#none" class="kw-thumb"><img src="img/main/s4_img2.jpg" alt=""></a>
+                    <div class="kw-txt">
+                      <p class="kw-brand">핑크풋</p>
+                      <p class="kw-name">켈러 씬스와 그로밋 3색 볼펜</p>
+                      <p class="kw-price"><span class="kw-sale">10%</span> 2,700원 <del class="kw-before">3,000원</del></p>
+                    </div>
+                    <button type="button" class="kw-heart" aria-label="찜">♡</button>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- column 2 -->
+              <div class="kw-col kw-col--yellow">
+                <a href="#none" class="kw-top" aria-label="키워드">
+                  <img class="kw-top-img" src="img/main/s4_titlecard2.jpg" alt="">
+
+                </a>
+
+                <ul class="kw-list">
+                  <li class="kw-item">
+                    <a href="pdp.html" class="kw-thumb"><img src="img/main/s4_img4.jpg" alt=""></a>
+                    <div class="kw-txt">
+                      <p class="kw-brand">드림씨앤씨</p>
+                      <p class="kw-name">[공식정품] 그로밋 맥그로우 펭귄 중형 인형 - 40cm</p>
+                      <p class="kw-price"><span class="kw-sale">23%</span> 13,900원 <del class="kw-before">18,000원</del></p>
+                    </div>
+                    <button type="button" class="kw-heart is-on" aria-label="찜">♥</button>
+                  </li>
+
+                  <li class="kw-item">
+                    <a href="#none" class="kw-thumb"><img src="img/main/s4_img5.jpg" alt=""></a>
+                    <div class="kw-txt">
+                      <p class="kw-brand">핑크풋</p>
+                      <p class="kw-name">켈러 씬스와 그로밋 3색 볼펜</p>
+                      <p class="kw-price"><span class="kw-sale">10%</span> 2,700원 <del class="kw-before">3,000원</del></p>
+                    </div>
+                    <button type="button" class="kw-heart" aria-label="찜">♡</button>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- column 3 -->
+              <div class="kw-col kw-col--green">
+                <a href="#none" class="kw-top" aria-label="키워드">
+                  <img class="kw-top-img" src="img/main/s4_titlecard3.jpg" alt="">
+
+                </a>
+
+                <ul class="kw-list">
+                  <li class="kw-item">
+                    <a href="pdp.html" class="kw-thumb"><img src="img/main/s4_img7.jpg" alt=""></a>
+                    <div class="kw-txt">
+                      <p class="kw-brand">드림씨앤씨</p>
+                      <p class="kw-name">[공식정품] 그로밋 맥그로우 펭귄 중형 인형 - 40cm</p>
+                      <p class="kw-price"><span class="kw-sale">23%</span> 13,900원 <del class="kw-before">18,000원</del></p>
+                    </div>
+                    <button type="button" class="kw-heart is-on" aria-label="찜">♥</button>
+                  </li>
+
+                  <li class="kw-item">
+                    <a href="#none" class="kw-thumb"><img src="img/main/s4_img8.jpg" alt=""></a>
+                    <div class="kw-txt">
+                      <p class="kw-brand">핑크풋</p>
+                      <p class="kw-name">켈러 씬스와 그로밋 3색 볼펜</p>
+                      <p class="kw-price"><span class="kw-sale">10%</span> 2,700원 <del class="kw-before">3,000원</del></p>
+                    </div>
+                    <button type="button" class="kw-heart" aria-label="찜">♡</button>
+                  </li>
+                </ul>
+              </div>
+
+
+
+            </div>
+          </div>
+        </section>
+
+
+        <div class="spacer"></div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+
+          <!-- 상단 링크 -->
+          <nav class="footer-nav" aria-label="푸터 메뉴">
+            <ul>
+              <li><a href="#none">POOM</a></li>
+              <li><a href="#none">회사소개</a></li>
+              <li><a href="#none">고객감동센터</a></li>
+              <li><a href="#none">매장안내</a></li>
+              <li><a href="#none">APP 설치</a></li>
+            </ul>
+          </nav>
+
+          <!-- 회사 정보 -->
+          <div class="footer-info">
+            <p class="footer-company">(주) 아트박스</p>
+            <p class="footer-copy">© 2020 ARTBOX CO., LTD ALL RIGHTS RESERVED</p>
+          </div>
+
+          <!-- SNS -->
+          <div class="footer-sns">
+            <a href="#none" aria-label="인스타그램">
+              <img src="img/main/logo_insta.png" alt="Instagram">
+            </a>
+            <a href="#none" aria-label="페이스북">
+              <img src="img/main/logo_facebook.png" alt="Facebook">
+            </a>
+            <a href="#none" aria-label="유튜브">
+              <img src="img/main/logo_youtube.png" alt="YouTube">
+            </a>
+          </div>
+
+          <!-- top 버튼 -->
+          <button type="button" class="footer-top" aria-label="상단으로">
+            <img src="img/main/icon_top-arrow.jpg" alt="Top">
+          </button>
+
+        </div>
+      </footer>
+
+
+            <!-- bottom nav -->
+      <nav class="bottom-nav" aria-label="하단 탭">
+        <a href="#none" class="bn-item active" data-tab="home">
+          <img src="img/main/footer_home_fill.png" alt="">
+          <span>홈</span>
+        </a>
+        <a href="#none" class="bn-item" data-tab="menu">
+          <img src="img/main/footer_category.png" alt="">
+          <span>카테고리</span>
+        </a>
+        <a href="#none" class="bn-item" data-tab="mypage">
+          <img src="img/main/footer_person.png" alt="">
+          <span>마이페이지</span>
+        </a>
+        <a href="#none" class="bn-item" data-tab="time">
+          <img src="img/main/footer_time.png" alt="">
+          <span>최근본상품</span>
+        </a>
+      </nav>
+
+
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
